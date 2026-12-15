@@ -1,0 +1,12 @@
+/checks/login.local
+/private/
+/sessions/
+/.build/
+/evidence/
+.env
+.env.*
+*.log
+*.sqlite*
+*.pem
+*.key
+/upload/

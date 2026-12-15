@@ -9,16 +9,20 @@ Search for a practitioner by name, speciality or location. Open a profile to see
 
 These screens come from the running PHP application with fictional records. A verified profile means an administrator reviewed the submitted documents. It is not a clinical endorsement.
 
-## Run locally
+## Try the clean QA release
 
-Install PHP 8.2 or later with **PDO SQLite** and **fileinfo**. You can use the PHP bundled with XAMPP. Keep this repository outside the public web directory. Apache, MySQL and a database import are not needed for local use.
+Download [Herbal-source.zip](https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System/releases/download/v0.1.0-qa.1/Herbal-source.zip) from [v0.1.0-qa.1](https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System/releases/tag/v0.1.0-qa.1) and extract it outside your web server’s public directory. Open the **Herbal-Directory** folder. This standalone snapshot contains 68 files, no legacy uploads and no populated database. [SHA-256 checksum](https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System/releases/download/v0.1.0-qa.1/Herbal-source.zip.sha256)
+
+Prefer Git? Check out just the clean tag:
 
 ```sh
-git clone --depth 1 https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System.git
-cd PHP-Herbal-Information-System
+git clone --single-branch --depth 1 --branch v0.1.0-qa.1 https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System.git herbal-qa
+cd herbal-qa
 ```
 
-**Windows:** double-click [Start.cmd](Start.cmd). **Linux or macOS:** run `sh start.sh`.
+Use PHP 8.2 or later with **PDO SQLite** and **fileinfo**. The PHP bundled with XAMPP works if those extensions are enabled. No Apache, MySQL or database import is needed.
+
+**Windows:** double-click `Start.cmd`. **Linux or macOS:** run `sh start.sh`.
 
 Open [http://127.0.0.1:18564/login.php](http://127.0.0.1:18564/login.php). The terminal prints the local account names and a password generated for this copy. Stop with **Ctrl+C**. Your changes stay on this computer.
 
@@ -29,6 +33,10 @@ Open [http://127.0.0.1:18564/login.php](http://127.0.0.1:18564/login.php). The t
 | `reviewer` | Check **Reviews**, inspect practitioner documents and manage listing visibility. |
 
 Switch accounts through the top-right menu. Use fictional details only. The local preview does not send messages or call numbers.
+
+## Development checkout
+
+`master` is the maintained development branch, not the clean QA snapshot. Even a shallow checkout of `master` includes historical uploads. Do not serve or redistribute that checkout. For testing or sharing, use the ZIP or the tagged command above.
 
 ## Guides
 

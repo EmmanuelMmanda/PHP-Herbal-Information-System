@@ -1,0 +1,15 @@
+# Exclude historical user content, old connection files and all runtime data.
+/upload export-ignore
+/upload/** export-ignore
+/private export-ignore
+/sessions export-ignore
+/evidence export-ignore
+/.build export-ignore
+/checks/login.local export-ignore
+/includes/database.php export-ignore
+/readme.php export-ignore
+/Database/herbalsue.sql export-ignore
+.env* export-ignore
+*.sqlite* export-ignore
+*.dump export-ignore
+*.bak export-ignore

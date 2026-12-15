@@ -14,7 +14,7 @@ These screens come from the running PHP application with fictional records. A ve
 Install PHP 8.2 or later with **PDO SQLite** and **fileinfo**. You can use the PHP bundled with XAMPP. Keep this repository outside the public web directory. Apache, MySQL and a database import are not needed for local use.
 
 ```sh
-git clone https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System.git
+git clone --depth 1 https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System.git
 cd PHP-Herbal-Information-System
 ```
 
@@ -34,8 +34,8 @@ Switch accounts through the top-right menu. Use fictional details only. The loca
 
 - [Search, submit a listing, verify a practitioner and review feedback](docs/workflows.md)
 - [Set up a private MariaDB instance, migrate files and test the application](docs/setup.md)
-- [Original project artwork](images/git.PNG)
+- [Original project artwork](https://github.com/EmmanuelMmanda/PHP-Herbal-Information-System/blob/master/images/git.PNG)
 
-The application keeps the original PHP route names. The launcher serves only [the files in the build list](checks/export.php). Do not host the repository root or use the legacy database dump to start a new installation.
+The application keeps the original PHP route names. The launcher serves only [the files in the build list](checks/export.php). For MariaDB, start with the [empty schema](Database/schema.sql) and apply [the field-width migration](Database-upgrade.sql). Never serve a checkout or distribute its historical uploads. Use the [source packaging guide](docs/setup.md#package-a-clean-source-copy).
 
 Figtree is bundled locally under the [SIL Open Font License](assets/OFL-Figtree.txt).

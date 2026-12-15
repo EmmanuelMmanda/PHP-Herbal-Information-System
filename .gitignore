@@ -10,3 +10,11 @@
 *.pem
 *.key
 /upload/
+# Keep database backups out of the source tree. Add migrations deliberately.
+*.sql
+*.sql.*
+*.dump
+*.bak
+!Database/schema.sql
+!Database-upgrade.sql
+!checks/sqlite.sql
